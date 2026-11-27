@@ -1,0 +1,5 @@
+[
+  {"id":"u-admin","email":"admin@haname.com","name":"Admin Haname","role":"admin","passwordHash":{"algorithm":"PBKDF2","hash":"SHA-256","iterations":120000,"salt":"aGFuYW1lLWFkbWluLXYx","digest":"he99Nxs3SfcM0EBaqOCCCJ+lN0s77LKtUteOwwooHWI="}},
+  {"id":"u-medico","email":"medico@haname.com","name":"Dr. Carlos Eduardo Mendes","role":"medico","doctorId":"d2","passwordHash":{"algorithm":"PBKDF2","hash":"SHA-256","iterations":120000,"salt":"aGFuYW1lLW1lZGljby12MQ==","digest":"MwxvmaebcXFjr63j6irxYbUCV9a/9Y1wpfPHqH+2lCs="}},
+  {"id":"u-paciente","email":"paciente@haname.com","name":"Pessoa Paciente","role":"paciente","birthDate":"1990-01-01","passwordHash":{"algorithm":"PBKDF2","hash":"SHA-256","iterations":120000,"salt":"aGFuYW1lLXBhY2llbnRlLXYx","digest":"kXx5NbF9bTkfPvcAbnNKb+B1wjfSST7ZnQUkhu8tg20="}}
+]

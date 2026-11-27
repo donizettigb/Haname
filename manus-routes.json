@@ -1,0 +1,100 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Painel da clínica — Haname"
+    },
+    {
+      "path": "/agendamento.html",
+      "title": "Agendamento — Haname"
+    },
+    {
+      "path": "/atendimento.html",
+      "title": "Atendimento — Haname"
+    },
+    {
+      "path": "/cadastro.html",
+      "title": "Cadastrar paciente — Haname"
+    },
+    {
+      "path": "/confirmar-agendamento.html",
+      "title": "Confirmação — Haname"
+    },
+    {
+      "path": "/confirmar.html",
+      "title": "Confirmação — Haname"
+    },
+    {
+      "path": "/contato.html",
+      "title": "Contato — Haname"
+    },
+    {
+      "path": "/dados.html",
+      "title": "Dados locais — Haname"
+    },
+    {
+      "path": "/equipe.html",
+      "title": "Equipe médica — Haname"
+    },
+    {
+      "path": "/faq.html",
+      "title": "Perguntas frequentes — Haname"
+    },
+    {
+      "path": "/index.html",
+      "title": "Painel da clínica — Haname"
+    },
+    {
+      "path": "/intranet.html",
+      "title": "Administração — Haname"
+    },
+    {
+      "path": "/intranetm.html",
+      "title": "Área médica — Haname"
+    },
+    {
+      "path": "/intranetp.html",
+      "title": "Área do paciente — Haname"
+    },
+    {
+      "path": "/intrenetp.html",
+      "title": "Redirecionamento — Haname"
+    },
+    {
+      "path": "/login.html",
+      "title": "Entrar — Haname"
+    },
+    {
+      "path": "/medicos.html",
+      "title": "Guia médico — Haname"
+    },
+    {
+      "path": "/pacientes.html",
+      "title": "Pacientes — Haname"
+    },
+    {
+      "path": "/perfil.html",
+      "title": "Perfil — Haname"
+    },
+    {
+      "path": "/planos.html",
+      "title": "Planos e convênios — Haname"
+    },
+    {
+      "path": "/pagamentos.html",
+      "title": "Pagamentos — Haname"
+    },
+    {
+      "path": "/recovery.html",
+      "title": "Recuperação local de acesso — Haname"
+    },
+    {
+      "path": "/recupsenha.html",
+      "title": "Redirecionamento — Haname"
+    },
+    {
+      "path": "/sobre.html",
+      "title": "Sobre — Haname"
+    }
+  ]
+}

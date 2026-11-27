@@ -1,0 +1,16 @@
+[
+  {
+    "id": "apt-test-2026-11-01",
+    "userId": "u-paciente",
+    "patientEmail": "paciente@haname.com",
+    "patientName": "Pessoa Paciente",
+    "doctorId": "d2",
+    "doctorName": "Dr. Carlos Eduardo Mendes",
+    "specialty": "Cardiologia",
+    "date": "2026-11-01",
+    "time": "10:00",
+    "notes": "Consulta de teste para experimentar a conclusão e o relatório médico.",
+    "status": "confirmed",
+    "testFixture": true
+  }
+]
